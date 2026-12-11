@@ -8,9 +8,7 @@ import numpy as np
 # DATA PROFILING AND CONSERVATIVE CLEANING
 # ============================================================
 
-PROJECT_ROOT = Path(
-    r"C:\Users\mexar\OneDrive\DE_Academy\HealthCare_Analysis"
-)
+PROJECT_ROOT = Path(__file__).resolve().parent.parent  # repo folder
 
 SOURCE_FILE = (
     PROJECT_ROOT
